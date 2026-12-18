@@ -80,7 +80,3 @@ Causal Forest variable importance reinforced the tree splits, identifying **`f3`
 * Athey, S., Tibshirani, J., & Wager, S. (2019). *Generalized random forests.* The Annals of Statistics, 47(2), 1148–1178.
 * Künzel, S. R., Sekhon, J. S., Bickel, P. J., & Yu, B. (2019). *Metalearners for estimating heterogeneous treatment effects using machine learning.* PNAS, 116(10), 4156–4165.
 * Gutierrez, P., & Gérardy, J. Y. (2017). *Causal inference and uplift modelling: A review of the literature.* JMLR Workshop and Conference Proceedings, 67, 1–13.
-
-## Acknowledgments
-
-Original course project collaborated with Heqiao Ruan (University of Pittsburgh, Dec. 2022).
